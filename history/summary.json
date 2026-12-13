@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/dominiklawetzky.de.ico",
     "slug": "dominik-lawetzkys-website",
     "status": "down",
-    "uptime": "95.22%",
+    "uptime": "95.19%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "73.34%",
+    "uptimeYear": "73.19%",
     "time": 1750,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 1809,
+    "timeYear": 1810,
     "dailyMinutesDown": {
       "2026-08-13": 109,
       "2026-08-14": 396,
@@ -42,7 +42,8 @@
       "2026-09-08": 29,
       "2026-09-09": 266,
       "2026-09-10": 307,
-      "2026-12-12": 1049,
+      "2026-12-13": 415,
+      "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -143,18 +144,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/gj-rtk.de.ico",
     "slug": "gruene-jugend-rheingau-taunus",
     "status": "down",
-    "uptime": "40.50%",
+    "uptime": "40.49%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 178,
     "timeDay": 68,
-    "timeWeek": 66,
-    "timeMonth": 74,
+    "timeWeek": 63,
+    "timeMonth": 75,
     "timeYear": 151,
     "dailyMinutesDown": {
-      "2026-12-12": 1050,
+      "2026-12-13": 415,
+      "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -517,8 +519,7 @@
       "2025-12-17": 1440,
       "2025-12-16": 1440,
       "2025-12-15": 1440,
-      "2025-12-14": 1440,
-      "2025-12-13": 1440
+      "2025-12-14": 1440
     }
   },
   {
@@ -527,7 +528,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/politikundwirtschaft.de.ico",
     "slug": "politik-und-wirtschaft",
     "status": "down",
-    "uptime": "14.19%",
+    "uptime": "14.18%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -538,7 +539,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-12": 1050,
+      "2026-12-13": 415,
+      "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
@@ -901,8 +903,7 @@
       "2025-12-17": 1440,
       "2025-12-16": 1440,
       "2025-12-15": 1440,
-      "2025-12-14": 1440,
-      "2025-12-13": 1440
+      "2025-12-14": 1440
     }
   },
   {
@@ -910,17 +911,17 @@
     "url": "https://anna-luehrmann.de",
     "icon": "https://icons.duckduckgo.com/ip3/anna-luehrmann.de.ico",
     "slug": "anna-luehrmanns-website",
-    "status": "down",
-    "uptime": "98.90%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "88.20%",
-    "uptimeMonth": "73.66%",
-    "uptimeYear": "93.87%",
+    "status": "up",
+    "uptime": "98.87%",
+    "uptimeDay": "44.08%",
+    "uptimeWeek": "80.21%",
+    "uptimeMonth": "72.29%",
+    "uptimeYear": "93.71%",
     "time": 1585,
-    "timeDay": 1975,
-    "timeWeek": 1666,
-    "timeMonth": 2140,
-    "timeYear": 1598,
+    "timeDay": 1942,
+    "timeWeek": 1683,
+    "timeMonth": 2134,
+    "timeYear": 1599,
     "dailyMinutesDown": {
       "2026-09-05": 359,
       "2026-09-06": 182,
@@ -1001,7 +1002,8 @@
       "2026-12-02": 347,
       "2026-12-10": 212,
       "2026-12-09": 978,
-      "2026-12-12": 0
+      "2026-12-13": 415,
+      "2026-12-12": 391
     }
   }
 ]
